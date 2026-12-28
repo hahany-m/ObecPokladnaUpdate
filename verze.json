@@ -1,1 +1,1 @@
-{"verze": "1.1.0", "soubor": "Pokladna-1.1.0.exe", "sha256": "f6e89ff81e34fb0a07afb9a40b6c5eebb703bab558208861b5e784bc57fdfb5d", "poznamka": "Průvodce kroky pro pokladní i účetní, předávání přes kDrive, automatické aktualizace."}
+{"verze": "1.2.0", "soubor": "Pokladna-1.2.0.exe", "sha256": "e75794c58dc1471bf3a71a027b7de0d575aaa9c61f4fe461c25a91de534b4898", "poznamka": "Nová role Starosta s přehledy hospodaření z výkazů MUNIS. Účetní: po změně nastavení exportu nebo předkontací program nabídne odeslání pokladní. Export hlídá, aby u účelu nebyl stejný účet jako pokladna."}
